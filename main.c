@@ -1,4 +1,5 @@
 #include <stdio.h>
+#include "account.h"
 
 // DUMMY FNC
 
@@ -39,25 +40,25 @@ int main()
 
         else if (choice == 2)
         {
-            depositMoney();
+            // depositMoney();
             break;
         }
 
         else if (choice == 3)
         {
-            withdrawMoney();
+            // withdrawMoney();
             break;
         }
 
         else if (choice == 4)
         {
-            checkBalance();
+            // checkBalance();
             break;
         }
 
         else if (choice == 5)
         {
-            transactionHistory();
+            // transactionHistory();
             break;
         }
 
