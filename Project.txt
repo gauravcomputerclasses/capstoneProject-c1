@@ -1,0 +1,17 @@
+main.c - main menu and program direction
+
+account.c - Create, Search and manage account
+account.h - Structures and Declartion
+
+transaction.c - Deposit, Withdrawl and history
+transaction.h - Declartion Of transaction
+
+file_manager.c - Read/Write Files of Accouts and transaction
+file_manager.h - File Management Declartion
+
+display.c - display account and transaction details
+display.h - Declartion
+
+NEW FOLDER (DATA)
+    1. account.dat / accounts.txt
+    2. transaction.dat / transaction.txt
